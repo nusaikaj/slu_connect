@@ -7,6 +7,9 @@ const questionSchema = new mongoose.Schema(
     body: { type: String, required: true },
     tags: [{ type: String }],
     status: { type: String, enum: ["open", "solved"], default: "open" },
+    fileUrl: { type: String, default: "" },
+    fileName: { type: String, default: "" },
+    fileType: { type: String, default: "" },
   },
   { timestamps: true }
 );
